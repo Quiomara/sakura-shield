@@ -6,8 +6,6 @@ Sakura Shield te ayuda a revisar qué información quedaría expuesta antes de c
 
 **Demo web:** pendiente de publicación en GitHub Pages.
 
-![Vista de Sakura Shield con datos ficticios, un informe de privacidad y una vista previa del texto anonimizado](docs/sakura-shield-demo.png)
-
 ## Qué puedes hacer
 
 - **Analizar texto y código.** Pega contenido o abre un archivo UTF-8. La app busca posibles contraseñas, tokens, API keys, correos y celulares colombianos. También detecta nombres, identificaciones y direcciones cuando están etiquetados.
