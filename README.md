@@ -100,3 +100,4 @@ npm run preview
 ```
 
 La compilación genera el sitio estático en `dist/`. El proyecto incluye un flujo de GitHub Actions que ejecuta las pruebas, compila la app y publica el resultado. En el repositorio, selecciona **Settings → Pages → Source → GitHub Actions**. Si ya subiste el código a `main`, puedes iniciar el despliegue desde la pestaña **Actions**.
+
