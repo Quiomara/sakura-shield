@@ -4,7 +4,7 @@
 
 Sakura Shield te ayuda a revisar qué información quedaría expuesta antes de compartir un archivo, una captura o un fragmento de código. Tú eliges qué ocultar y descargas una copia lista para revisar.
 
-**Demo web:** pendiente de publicación en GitHub Pages.
+**Demo web:** [Probar Sakura Shield](https://quiomara.github.io/sakura-shield/)
 
 ![Vista de Sakura Shield con datos ficticios, un informe de privacidad y una vista previa del texto anonimizado](docs/sakura-shield-demo.png)
 
